@@ -18,6 +18,7 @@ public class Program
         {
             app.UseExceptionHandler("/Error");
         }
+
         app.MapRazorComponents<App>()
             .AddInteractiveServerRenderMode();
 
